@@ -1,0 +1,20 @@
+[
+  {
+    "id": 2,
+    "name": "Smartphone",
+    "description": "Android smartphone with excellent camera quality",
+    "price": 32000
+  },
+  {
+    "id": 3,
+    "name": "Headphone",
+    "description": "Wireless noise cancelling headphone",
+    "price": 4500
+  },
+  {
+    "id": 1778693759549,
+    "name": "maruf",
+    "description": "Something is happend",
+    "price": 12000
+  }
+]
